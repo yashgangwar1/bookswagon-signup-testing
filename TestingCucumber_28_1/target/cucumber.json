@@ -1,0 +1,212 @@
+[
+  {
+    "line": 3,
+    "elements": [
+      {
+        "start_timestamp": "2026-01-28T07:02:18.349Z",
+        "line": 13,
+        "name": "Validate signup result",
+        "description": "",
+        "id": "sign-up-bookswagon;validate-signup-result;;2",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 8953594400,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "I am on the BooksWagon signup page",
+            "match": {
+              "location": "ValidChecking.dataCheck.openSignupPage()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1280856900,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I sign up using name \"Priyanshu\" and mobile \"9998887776\" expecting \"pass\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Priyanshu\"",
+                  "offset": 21
+                },
+                {
+                  "val": "\"9998887776\"",
+                  "offset": 44
+                },
+                {
+                  "val": "\"pass\"",
+                  "offset": 67
+                }
+              ],
+              "location": "ValidChecking.dataCheck.signup(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 508613800,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "Signup should match expected result",
+            "match": {
+              "location": "ValidChecking.dataCheck.validateResult()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@signup"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-01-28T07:02:29.116Z",
+        "line": 14,
+        "name": "Validate signup result",
+        "description": "",
+        "id": "sign-up-bookswagon;validate-signup-result;;3",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 7622060600,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "I am on the BooksWagon signup page",
+            "match": {
+              "location": "ValidChecking.dataCheck.openSignupPage()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1489695300,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I sign up using name \"Yash Gangwar\" and mobile \"8887776665\" expecting \"pass\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Yash Gangwar\"",
+                  "offset": 21
+                },
+                {
+                  "val": "\"8887776665\"",
+                  "offset": 47
+                },
+                {
+                  "val": "\"pass\"",
+                  "offset": 70
+                }
+              ],
+              "location": "ValidChecking.dataCheck.signup(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 464605600,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "Signup should match expected result",
+            "match": {
+              "location": "ValidChecking.dataCheck.validateResult()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@signup"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-01-28T07:02:38.701Z",
+        "line": 15,
+        "name": "Validate signup result",
+        "description": "",
+        "id": "sign-up-bookswagon;validate-signup-result;;4",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 7619051700,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "I am on the BooksWagon signup page",
+            "match": {
+              "location": "ValidChecking.dataCheck.openSignupPage()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1776908700,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I sign up using name \"Aditya Sha\" and mobile \"9011255325\" expecting \"fail\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Aditya Sha\"",
+                  "offset": 21
+                },
+                {
+                  "val": "\"9011255325\"",
+                  "offset": 45
+                },
+                {
+                  "val": "\"fail\"",
+                  "offset": 68
+                }
+              ],
+              "location": "ValidChecking.dataCheck.signup(java.lang.String,java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "error_message": "java.lang.AssertionError: Signup result mismatch! expected [fail] but found [pass]\r\n\tat org.testng.Assert.fail(Assert.java:111)\r\n\tat org.testng.Assert.failNotEquals(Assert.java:1578)\r\n\tat org.testng.Assert.assertEqualsImpl(Assert.java:150)\r\n\tat org.testng.Assert.assertEquals(Assert.java:132)\r\n\tat org.testng.Assert.assertEquals(Assert.java:656)\r\n\tat ValidChecking.dataCheck.validateResult(dataCheck.java:56)\r\n\tat ✽.Signup should match expected result(file:///C:/Users/yash.gangwar1/eclipse-workspace/TestingCucumber_28_1/src/test/java/Features/signup.feature:9)\r\n",
+              "duration": 33867900,
+              "status": "failed"
+            },
+            "line": 9,
+            "name": "Signup should match expected result",
+            "match": {
+              "location": "ValidChecking.dataCheck.validateResult()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@signup"
+          }
+        ]
+      }
+    ],
+    "name": "Sign up BooksWagon",
+    "description": "",
+    "id": "sign-up-bookswagon",
+    "keyword": "Feature",
+    "uri": "file:src/test/java/Features/signup.feature",
+    "tags": []
+  }
+]
