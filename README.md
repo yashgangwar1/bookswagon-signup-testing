@@ -1,0 +1,1 @@
+Implemented automation for a web‑based bookstore application using Cucumber and Selenium, covering signup form validation, input verification from feature files, and pass/fail detection of the reCAPTCHA step
